@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212"
+    android:padding="12dp">
+
+    <!-- Display untuk menampilkan input dan hasil -->
+    <EditText
+        android:id="@+id/display"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginBottom="16dp"
+        android:textSize="40sp"
+        android:text="0"
+        android:gravity="end|bottom"
+        android:padding="16dp"
+        android:background="#1e1e1e"
+        android:textColor="#ffffff"
+        android:editable="false"
+        android:focusable="false"
+        android:cursorVisible="false" />
+
+    <!-- Grid untuk tombol-tombol kalkulator -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:rowCount="6"
+        android:columnCount="4"
+        android:alignmentMode="alignBounds"
+        android:columnOrderPreserved="false">
+
+        <!-- Baris 1: Tombol khusus -->
+        <Button
+            android:id="@+id/btn_clear"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="C"
+            android:textSize="24sp"
+            android:backgroundTint="#ff6b6b"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_backspace"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="⌫"
+            android:textSize="24sp"
+            android:backgroundTint="#6c757d"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_percent"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="%"
+            android:textSize="24sp"
+            android:backgroundTint="#6c757d"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_divide"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="÷"
+            android:textSize="24sp"
+            android:backgroundTint="#ff9f43"
+            android:textColor="#ffffff" />
+
+        <!-- Baris 2: Tombol kurung dan angka 7-9 -->
+        <Button
+            android:id="@+id/btn_open_bracket"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="("
+            android:textSize="24sp"
+            android:backgroundTint="#6c757d"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_close_bracket"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text=")"
+            android:textSize="24sp"
+            android:backgroundTint="#6c757d"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_decimal"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="."
+            android:textSize="24sp"
+            android:backgroundTint="#6c757d"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_multiply"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="×"
+            android:textSize="24sp"
+            android:backgroundTint="#ff9f43"
+            android:textColor="#ffffff" />
+
+        <!-- Baris 3: Angka 4-6 dan operator -->
+        <Button
+            android:id="@+id/btn_7"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="7"
+            android:textSize="24sp"
+            android:backgroundTint="#2d3436"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_8"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="8"
+            android:textSize="24sp"
+            android:backgroundTint="#2d3436"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_9"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="9"
+            android:textSize="24sp"
+            android:backgroundTint="#2d3436"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_subtract"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="-"
+            android:textSize="24sp"
+            android:backgroundTint="#ff9f43"
+            android:textColor="#ffffff" />
+
+        <!-- Baris 4: Angka 1-3 dan operator -->
+        <Button
+            android:id="@+id/btn_4"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="4"
+            android:textSize="24sp"
+            android:backgroundTint="#2d3436"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_5"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="5"
+            android:textSize="24sp"
+            android:backgroundTint="#2d3436"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_6"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="6"
+            android:textSize="24sp"
+            android:backgroundTint="#2d3436"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_add"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="+"
+            android:textSize="24sp"
+            android:backgroundTint="#ff9f43"
+            android:textColor="#ffffff" />
+
+        <!-- Baris 5: Angka 0, desimal, dan equals -->
+        <Button
+            android:id="@+id/btn_1"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="1"
+            android:textSize="24sp"
+            android:backgroundTint="#2d3436"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_2"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="2"
+            android:textSize="24sp"
+            android:backgroundTint="#2d3436"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_3"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="3"
+            android:textSize="24sp"
+            android:backgroundTint="#2d3436"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:id="@+id/btn_equals"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="="
+            android:textSize="24sp"
+            android:backgroundTint="#10ac84"
+            android:textColor="#ffffff" />
+
+        <!-- Tombol kosong untuk melengkapi baris ke-6 -->
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:visibility="invisible" />
+
+        <!-- Baris 6: Tombol 0  -->
+        <Button
+            android:id="@+id/btn_0"
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:text="0"
+            android:textSize="24sp"
+            android:backgroundTint="#2d3436"
+            android:textColor="#ffffff" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:visibility="invisible" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="6dp"
+            android:visibility="invisible" />
+
+    </GridLayout>
+
+</LinearLayout>
